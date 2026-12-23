@@ -31,6 +31,6 @@ Octaeve Grotesk A is a neo-grotesque that pairs precision with the character of 
 
 Octaeve Grotesk A is licensed under the [SIL Open Font License 1.1](OFL.txt). You can use, modify and share it freely, including in commercial work, but you can't sell the fonts on their own.
 
-The typeface began as [Inter](https://github.com/rsms/inter) and has been redrawn throughout. Inter's copyright notice is included in the license.
+The typeface began as a single weight of [Inter](https://github.com/rsms/inter), which was completely redrawn. All weights, in both upright and italic, have been drawn manually throughout. Inter's copyright notice is included in the license.
 
 Made by [Octaeve](https://octaeve.xyz).
