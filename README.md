@@ -27,8 +27,6 @@ Octaeve Grotesk A is a neo-grotesque that pairs precision with the character of 
 | [`fonts/otf`](fonts/otf) | 16 static fonts, one file per style |
 | [`fonts/variable`](fonts/variable) | 2 variable fonts, upright and italic, weight 300–1000 |
 
-To download everything, choose **Code → Download ZIP** at the top of this page. Install either the static or the variable fonts, not both.
-
 ## License
 
 Octaeve Grotesk A is licensed under the [SIL Open Font License 1.1](OFL.txt). You can use, modify and share it freely, including in commercial work, but you can't sell the fonts on their own.
