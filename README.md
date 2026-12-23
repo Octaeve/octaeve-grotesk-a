@@ -24,8 +24,8 @@ Octaeve Grotesk A is a neo-grotesque that pairs precision with the character of 
 
 | Folder | Contents |
 |---|---|
-| [`fonts/otf`](fonts/otf) | 16 static fonts, one file per style |
-| [`fonts/variable`](fonts/variable) | 2 variable fonts, upright and italic, weight 300–1000 |
+| [`fonts/otf`](fonts/otf) | 16 static fonts. |
+| [`fonts/variable`](fonts/variable) | 2 variable fonts, upright and italic. |
 
 ## License
 
